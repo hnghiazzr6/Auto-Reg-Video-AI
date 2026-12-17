@@ -1,4 +1,4 @@
-# Video AI Studio
+# Video AI 
 
 **made by hnghiazzr6**
 
