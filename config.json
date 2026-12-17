@@ -1,0 +1,33 @@
+{
+  "api_base_url": "https://generativelanguage.googleapis.com/v1beta",
+  "api_key": "AQ.Ab8RN6L9qRs8iOZUYFZgIoPCcJ4CSDGzvlzOyj0SikyOhnykSg",
+  "api_key_style": "Gemini API Key",
+  "provider": "Gemini",
+  "generate_endpoint": "interactions",
+  "poll_endpoint": "",
+  "test_method": "GET",
+  "test_endpoint": "models",
+  "extra_headers": {},
+  "request_timeout": 600,
+  "poll_interval": 8,
+  "max_poll_attempts": 45,
+  "output_dir": "E:/ex/output",
+  "profiles": [
+    {
+      "name": "Gemini",
+      "provider": "Gemini",
+      "api_base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "api_key": "AQ.Ab8RN6L9qRs8iOZUYFZgIoPCcJ4CSDGzvlzOyj0SikyOhnykSg",
+      "api_key_style": "Gemini API Key",
+      "generate_endpoint": "interactions",
+      "poll_endpoint": "",
+      "test_method": "GET",
+      "test_endpoint": "models",
+      "request_timeout": 600
+    }
+  ],
+  "active_profile": "Gemini",
+  "language": "vi",
+  "theme": "light",
+  "name": "Gemini"
+}
